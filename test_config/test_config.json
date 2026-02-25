@@ -1,0 +1,66 @@
+{
+  "sources": [
+    {
+      "id": "rest_api",
+      "name": "JSONPlaceholder REST API",
+      "type": "rest_api",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "timeout": 30,
+      "retries": 2,
+      "fields_mapping": {
+        "id": "id",
+        "name": "title",
+        "value": "body",
+        "timestamp": "userId",
+        "status": "status"
+      }
+    },
+    {
+      "id": "rest_api_users",
+      "name": "JSONPlaceholder Users",
+      "type": "rest_api",
+      "url": "https://jsonplaceholder.typicode.com/users",
+      "timeout": 30,
+      "retries": 2,
+      "fields_mapping": {
+        "id": "id",
+        "name": "name",
+        "value": "email",
+        "timestamp": "username"
+      }
+    },
+    {
+      "id": "local_json",
+      "name": "Local JSON Data",
+      "type": "local_file",
+      "url": "file://./test_config/sample_data.json",
+      "timeout": 10,
+      "retries": 0
+    },
+    {
+      "id": "local_csv",
+      "name": "Local CSV Data",
+      "type": "local_file",
+      "url": "file://./test_config/sample_data.csv",
+      "timeout": 10,
+      "retries": 0
+    },
+    {
+      "id": "mock_api",
+      "name": "Mock API (simulated)",
+      "type": "rest_api",
+      "url": "https://jsonplaceholder.typicode.com/comments",
+      "timeout": 30,
+      "retries": 1,
+      "fields_mapping": {
+        "id": "id",
+        "name": "email",
+        "value": "body",
+        "timestamp": "postId"
+      }
+    }
+  ],
+  "output_dir": "./test_output",
+  "deduplicate": true,
+  "incremental": true
+}
