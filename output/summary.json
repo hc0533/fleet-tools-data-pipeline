@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "rest_api": {
+      "status": "success",
+      "records": 100,
+      "duration": 0.196492
+    },
+    "rest_api_users": {
+      "status": "success",
+      "records": 10,
+      "duration": 0.197618
+    },
+    "local_json": {
+      "status": "success",
+      "records": 500,
+      "duration": 0.061929
+    },
+    "local_csv": {
+      "status": "success",
+      "records": 500,
+      "duration": 0.055872
+    },
+    "mock_api": {
+      "status": "success",
+      "records": 500,
+      "duration": 0.07623
+    }
+  },
+  "total_fetched": 1610,
+  "total_unique": 1610,
+  "by_source": {
+    "local_json": 500,
+    "local_csv": 500,
+    "mock_api": 500,
+    "rest_api": 100,
+    "rest_api_users": 10
+  },
+  "time_range": {
+    "earliest": "2026-02-01T00:00:00",
+    "latest": "2026-07-26T10:35:52.456502"
+  }
+}
